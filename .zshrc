@@ -16,7 +16,9 @@ export PROMPT='%F{yellow}${vcs_info_msg_0_}%f %F{green}%~%f $ '
 HEROKU_AC_ZSH_SETUP_PATH=/Users/paul/Library/Caches/heroku/autocomplete/zsh_setup && test -f $HEROKU_AC_ZSH_SETUP_PATH && source $HEROKU_AC_ZSH_SETUP_PATH;
 
 # Initialize direnv
-eval "$(direnv hook zsh)"
+if type direnv &>/dev/null; then
+  eval "$(direnv hook zsh)"
+fi
 
 # Shell aliases
 alias x='bundle exec'

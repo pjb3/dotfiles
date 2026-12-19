@@ -52,7 +52,9 @@ PATH+=:bin
 export PATH
 
 # Mise
-eval "$(/opt/homebrew/bin/mise activate zsh)"
+if type mise &>/dev/null; then
+  eval "$(mise activate zsh)"
+fi
 
 # pretty colors
 export LESS='-R'

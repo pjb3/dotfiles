@@ -38,7 +38,7 @@ export FLUTTER_PATH=/usr/local/flutter
 PATH+=:$FLUTTER_PATH/bin
 
 # homebrew
-PATH+=:/opt/homebrew/bin:/usr/local/bin:/usr/local/sbin
+PATH+=:/opt/homebrew/bin:/opt/homebrew/sbin:/usr/local/bin:/usr/local/sbin
 
 # unix
 PATH+=:/usr/bin:/bin:/usr/sbin:/sbin:/usr/X11/bin

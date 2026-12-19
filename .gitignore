@@ -2,3 +2,5 @@
 .ls_profile
 .netrwhist
 .DS_Store
+
+**/.claude/settings.local.json

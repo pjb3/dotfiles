@@ -1,5 +1,5 @@
-export EDITOR="code -w"
-export VISUAL="code -w"
+export EDITOR="zed --wait"
+export VISUAL="zed --wait"
 
 # my bin
 PATH=~/bin
@@ -8,7 +8,7 @@ PATH=~/bin
 PATH+=:$HOME/.local/bin
 
 # Postgres
-export PGHOME=/Applications/Postgres.app/Contents/Versions/latest
+export PGHOME=/Applications/Postgres.app/Contents/Versions/18
 PATH+=:$PGHOME/bin
 
 # Java
